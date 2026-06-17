@@ -1,0 +1,11 @@
+{
+  "labApp": {
+    "CarType": {
+      "null": "",
+      "SEDAN": "SEDAN",
+      "SUV": "SUV",
+      "HATCHBACK": "HATCHBACK",
+      "SPORT": "SPORT"
+    }
+  }
+}

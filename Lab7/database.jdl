@@ -1,0 +1,51 @@
+// Typ wyliczeniowy (Enum)
+enum CarType {
+    SEDAN, SUV, HATCHBACK, SPORT
+}
+
+// Encje z wymaganymi typami: String, Float, Date (LocalDate), Enum
+entity Car {
+    brand String required
+    model String required
+    dailyRate Float required
+    carType CarType required
+}
+
+entity Insurance {
+    policyNumber String required
+    expiryDate LocalDate required
+}
+
+entity Client {
+    firstName String required
+    lastName String required
+    email String required
+}
+
+entity Rental {
+    startDate LocalDate required
+    endDate LocalDate required
+    totalCost Float required
+}
+
+entity Equipment {
+    name String required
+    price Float required
+}
+
+// 1. Relacja OneToOne
+relationship OneToOne {
+    Car{insurance} to Insurance
+}
+
+// 2. Relacja OneToMany
+relationship OneToMany {
+    Client{rental} to Rental{client}
+}
+
+// 3. Relacja ManyToMany
+relationship ManyToMany {
+    Car{equipment(name)} to Equipment{car(model)}
+}
+
+paginate all with pagination

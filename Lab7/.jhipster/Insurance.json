@@ -1,0 +1,22 @@
+{
+  "annotations": {
+    "changelogDate": "20260617133530"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "policyNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "expiryDate",
+      "fieldType": "LocalDate",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "name": "Insurance",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no"
+}

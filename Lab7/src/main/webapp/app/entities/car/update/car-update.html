@@ -1,0 +1,131 @@
+<div class="d-flex justify-content-center">
+  <div class="col-8">
+    <form name="editForm" novalidate (ngSubmit)="save()" [formGroup]="editForm">
+      <h2 id="jhi-car-heading" data-cy="CarCreateUpdateHeading" jhiTranslate="labApp.car.home.createOrEditLabel">Create or edit a Car</h2>
+
+      <div>
+        <jhi-alert-error />
+
+        @if (editForm.controls.id.value !== null) {
+          <div class="mb-3">
+            <label class="form-label" for="field_id" jhiTranslate="global.field.id">ID</label>
+            <input type="number" class="form-control" name="id" id="field_id" data-cy="id" formControlName="id" [readonly]="true" />
+          </div>
+        }
+
+        @let brandRef = editForm.get('brand')!;
+        <div class="mb-3">
+          <label class="form-label" for="field_brand" jhiTranslate="labApp.car.brand">Brand</label>
+          <input type="text" class="form-control" name="brand" id="field_brand" data-cy="brand" formControlName="brand" />
+          @if (brandRef.invalid && (brandRef.dirty || brandRef.touched)) {
+            <div>
+              @if (editForm.get('brand')?.errors?.required) {
+                <small class="form-text text-danger" jhiTranslate="entity.validation.required">This field is required.</small>
+              }
+            </div>
+          }
+        </div>
+
+        @let modelRef = editForm.get('model')!;
+        <div class="mb-3">
+          <label class="form-label" for="field_model" jhiTranslate="labApp.car.model">Model</label>
+          <input type="text" class="form-control" name="model" id="field_model" data-cy="model" formControlName="model" />
+          @if (modelRef.invalid && (modelRef.dirty || modelRef.touched)) {
+            <div>
+              @if (editForm.get('model')?.errors?.required) {
+                <small class="form-text text-danger" jhiTranslate="entity.validation.required">This field is required.</small>
+              }
+            </div>
+          }
+        </div>
+
+        @let dailyRateRef = editForm.get('dailyRate')!;
+        <div class="mb-3">
+          <label class="form-label" for="field_dailyRate" jhiTranslate="labApp.car.dailyRate">Daily Rate</label>
+          <input type="number" class="form-control" name="dailyRate" id="field_dailyRate" data-cy="dailyRate" formControlName="dailyRate" />
+          @if (dailyRateRef.invalid && (dailyRateRef.dirty || dailyRateRef.touched)) {
+            <div>
+              @if (editForm.get('dailyRate')?.errors?.required) {
+                <small class="form-text text-danger" jhiTranslate="entity.validation.required">This field is required.</small>
+              }
+              <small
+                class="form-text text-danger"
+                [hidden]="!editForm.get('dailyRate')?.errors?.number"
+                jhiTranslate="entity.validation.number"
+                >This field should be a number.</small
+              >
+            </div>
+          }
+        </div>
+
+        @let carTypeRef = editForm.get('carType')!;
+        <div class="mb-3">
+          <label class="form-label" for="field_carType" jhiTranslate="labApp.car.carType">Car Type</label>
+          <select class="form-control" name="carType" formControlName="carType" id="field_carType" data-cy="carType">
+            <option [ngValue]="null">{{ 'labApp.CarType.null' | translate }}</option>
+            @for (carType of carTypeValues; track $index) {
+              <option [value]="carType">{{ 'labApp.CarType.' + carType | translate }}</option>
+            }
+          </select>
+          @if (carTypeRef.invalid && (carTypeRef.dirty || carTypeRef.touched)) {
+            <div>
+              @if (editForm.get('carType')?.errors?.required) {
+                <small class="form-text text-danger" jhiTranslate="entity.validation.required">This field is required.</small>
+              }
+            </div>
+          }
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label" for="field_insurance" jhiTranslate="labApp.car.insurance">Insurance</label>
+          <select
+            class="form-control"
+            id="field_insurance"
+            data-cy="insurance"
+            name="insurance"
+            formControlName="insurance"
+            [compareWith]="compareInsurance"
+          >
+            <option [ngValue]="null"></option>
+            @for (insuranceOption of insurancesCollection(); track $index) {
+              <option [ngValue]="insuranceOption">{{ insuranceOption.id }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="field_equipments" jhiTranslate="labApp.car.equipment">Equipment</label>
+          <select
+            class="form-control"
+            id="field_equipments"
+            data-cy="equipment"
+            multiple
+            name="equipments"
+            formControlName="equipments"
+            [compareWith]="compareEquipment"
+          >
+            @for (equipmentOption of equipmentsSharedCollection(); track $index) {
+              <option [ngValue]="equipmentOption">{{ equipmentOption.name }}</option>
+            }
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <button type="button" id="cancel-save" data-cy="entityCreateCancelButton" class="btn btn-secondary" (click)="previousState()">
+          <fa-icon icon="ban" />&nbsp;<span jhiTranslate="entity.action.cancel">Cancel</span>
+        </button>
+
+        <button
+          type="submit"
+          id="save-entity"
+          data-cy="entityCreateSaveButton"
+          [disabled]="editForm.invalid || isSaving()"
+          class="btn btn-primary"
+        >
+          <fa-icon icon="save" />&nbsp;<span jhiTranslate="entity.action.save">Save</span>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,48 @@
+{
+  "annotations": {
+    "changelogDate": "20260617133529"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "brand",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "model",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "dailyRate",
+      "fieldType": "Float",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "carType",
+      "fieldType": "CarType",
+      "fieldValidateRules": ["required"],
+      "fieldValues": "SEDAN,SUV,HATCHBACK,SPORT"
+    }
+  ],
+  "name": "Car",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "insurance",
+      "relationshipName": "insurance",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-one"
+    },
+    {
+      "otherEntityField": "name",
+      "otherEntityName": "equipment",
+      "otherEntityRelationshipName": "car",
+      "relationshipName": "equipment",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-many"
+    }
+  ],
+  "searchEngine": "no"
+}

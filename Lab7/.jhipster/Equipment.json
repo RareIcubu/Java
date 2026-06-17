@@ -1,0 +1,31 @@
+{
+  "annotations": {
+    "changelogDate": "20260617133533"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "name",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "price",
+      "fieldType": "Float",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "name": "Equipment",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityField": "model",
+      "otherEntityName": "car",
+      "otherEntityRelationshipName": "equipment",
+      "relationshipName": "car",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-many"
+    }
+  ],
+  "searchEngine": "no"
+}

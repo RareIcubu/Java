@@ -1,0 +1,65 @@
+<div class="d-flex justify-content-center">
+  <div class="col-8">
+    @if (car(); as carRef) {
+      <div>
+        <h2 data-cy="carDetailsHeading"><span jhiTranslate="labApp.car.detail.title">Car</span></h2>
+
+        <hr />
+
+        <jhi-alert-error />
+
+        <jhi-alert />
+
+        <dl class="row-md jh-entity-details">
+          <dt><span jhiTranslate="global.field.id">ID</span></dt>
+          <dd>
+            <span>{{ carRef.id }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.car.brand">Brand</span></dt>
+          <dd>
+            <span>{{ carRef.brand }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.car.model">Model</span></dt>
+          <dd>
+            <span>{{ carRef.model }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.car.dailyRate">Daily Rate</span></dt>
+          <dd>
+            <span>{{ carRef.dailyRate }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.car.carType">Car Type</span></dt>
+          <dd>
+            <span [jhiTranslate]="'labApp.CarType.' + (carRef.carType ?? 'null')">{{
+              { null: '', SEDAN: 'SEDAN', SUV: 'SUV', HATCHBACK: 'HATCHBACK', SPORT: 'SPORT' }[carRef.carType ?? 'null']
+            }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.car.insurance">Insurance</span></dt>
+          <dd>
+            @if (car()!.insurance) {
+              <div>
+                <a [routerLink]="['/insurance', car()!.insurance?.id, 'view']">{{ carRef.insurance?.id }}</a>
+              </div>
+            }
+          </dd>
+          <dt><span jhiTranslate="labApp.car.equipment">Equipment</span></dt>
+          <dd>
+            @for (equipment of carRef.equipments; track $index; let last = $last) {
+              <span>
+                <a [routerLink]="['/equipment', equipment.id, 'view']">{{ equipment?.name }}</a
+                >{{ last ? '' : ', ' }}
+              </span>
+            }
+          </dd>
+        </dl>
+
+        <button type="submit" (click)="previousState()" class="btn btn-info" data-cy="entityDetailsBackButton">
+          <fa-icon icon="arrow-left" />&nbsp;<span jhiTranslate="entity.action.back">Back</span>
+        </button>
+
+        <button type="button" [routerLink]="['/car', carRef.id, 'edit']" class="btn btn-primary">
+          <fa-icon icon="pencil-alt" />&nbsp;<span jhiTranslate="entity.action.edit">Edit</span>
+        </button>
+      </div>
+    }
+  </div>
+</div>

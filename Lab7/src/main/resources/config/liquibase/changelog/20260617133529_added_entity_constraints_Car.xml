@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+    <!--
+        Added the constraints for entity Car.
+    -->
+    <changeSet id="20260617133529-2" author="jhipster">
+
+        <addForeignKeyConstraint baseColumnNames="insurance_id"
+                                 baseTableName="car"
+                                 constraintName="fk_car__insurance_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="insurance"
+                                 />
+
+        <addForeignKeyConstraint baseColumnNames="car_id"
+                                 baseTableName="rel_car__equipment"
+                                 constraintName="fk_rel_car__equipment__car_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="car"
+                                 />
+
+        <addForeignKeyConstraint baseColumnNames="equipment_id"
+                                 baseTableName="rel_car__equipment"
+                                 constraintName="fk_rel_car__equipment__equipment_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="equipment"
+                                 />
+    </changeSet>
+</databaseChangeLog>

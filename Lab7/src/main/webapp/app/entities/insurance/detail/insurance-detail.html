@@ -1,0 +1,38 @@
+<div class="d-flex justify-content-center">
+  <div class="col-8">
+    @if (insurance(); as insuranceRef) {
+      <div>
+        <h2 data-cy="insuranceDetailsHeading"><span jhiTranslate="labApp.insurance.detail.title">Insurance</span></h2>
+
+        <hr />
+
+        <jhi-alert-error />
+
+        <jhi-alert />
+
+        <dl class="row-md jh-entity-details">
+          <dt><span jhiTranslate="global.field.id">ID</span></dt>
+          <dd>
+            <span>{{ insuranceRef.id }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.insurance.policyNumber">Policy Number</span></dt>
+          <dd>
+            <span>{{ insuranceRef.policyNumber }}</span>
+          </dd>
+          <dt><span jhiTranslate="labApp.insurance.expiryDate">Expiry Date</span></dt>
+          <dd>
+            <span>{{ insuranceRef.expiryDate | formatMediumDate }}</span>
+          </dd>
+        </dl>
+
+        <button type="submit" (click)="previousState()" class="btn btn-info" data-cy="entityDetailsBackButton">
+          <fa-icon icon="arrow-left" />&nbsp;<span jhiTranslate="entity.action.back">Back</span>
+        </button>
+
+        <button type="button" [routerLink]="['/insurance', insuranceRef.id, 'edit']" class="btn btn-primary">
+          <fa-icon icon="pencil-alt" />&nbsp;<span jhiTranslate="entity.action.edit">Edit</span>
+        </button>
+      </div>
+    }
+  </div>
+</div>
