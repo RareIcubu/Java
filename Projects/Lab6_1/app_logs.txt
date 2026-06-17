@@ -1,0 +1,70 @@
+[2026-06-03 15:43:57] [INFO] Uruchomienie aplikacji.
+[2026-06-03 15:44:29] [INFO] Załadowano plik: step5.jpg
+[2026-06-03 15:44:44] [INFO] Przeskalowano obraz do 1000x1000.
+[2026-06-03 15:44:46] [INFO] Obrócono obraz w lewo.
+[2026-06-03 15:44:47] [INFO] Obrócono obraz w lewo.
+[2026-06-03 15:44:47] [INFO] Obrócono obraz w lewo.
+[2026-06-03 15:44:47] [INFO] Obrócono obraz w lewo.
+[2026-06-03 15:44:51] [INFO] Wykonano negatyw.
+[2026-06-03 15:44:54] [INFO] Wykonano konturowanie.
+[2026-06-03 15:44:57] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:44:58] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:44:58] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:44:58] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:44:58] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:44:58] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:45:04] [INFO] Przywrócono oryginalne wymiary.
+[2026-06-03 15:45:16] [INFO] Zamknięcie aplikacji.
+[2026-06-03 15:45:48] [INFO] Uruchomienie aplikacji.
+[2026-06-03 15:45:57] [INFO] Zamknięcie aplikacji.
+[2026-06-03 15:46:16] [INFO] Uruchomienie aplikacji.
+[2026-06-03 15:46:23] [INFO] Załadowano plik: step5.jpg
+[2026-06-03 15:46:25] [ERROR] Użytkownik nie wybrał operacji z listy.
+[2026-06-03 15:46:26] [ERROR] Użytkownik nie wybrał operacji z listy.
+[2026-06-03 15:47:34] [INFO] Zamknięcie aplikacji.
+[2026-06-03 15:52:04] [INFO] Uruchomienie aplikacji.
+[2026-06-03 15:52:34] [INFO] Załadowano plik: step5.jpg
+[2026-06-03 15:52:36] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:52:36] [INFO] Obrócono obraz w prawo.
+[2026-06-03 15:52:37] [INFO] Obrócono obraz w prawo.
+[2026-06-03 17:03:21] [INFO] Uruchomienie aplikacji.
+[2026-06-03 17:03:28] [INFO] Załadowano plik: step5.jpg
+[2026-06-03 17:03:35] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:03:36] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:03:37] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:03:39] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:03:42] [ERROR] Użytkownik nie wybrał operacji z listy.
+[2026-06-03 17:03:42] [ERROR] Użytkownik nie wybrał operacji z listy.
+[2026-06-03 17:03:43] [ERROR] Użytkownik nie wybrał operacji z listy.
+[2026-06-03 17:03:49] [INFO] Wykonano negatyw.
+[2026-06-03 17:03:50] [INFO] Wykonano negatyw.
+[2026-06-03 17:04:02] [ERROR] Błąd progowania: For input string: "0.2"
+[2026-06-03 17:04:07] [INFO] Wykonano progowanie z progiem 1
+[2026-06-03 17:04:16] [INFO] Wykonano progowanie z progiem 10
+[2026-06-03 17:04:22] [INFO] Wykonano konturowanie.
+[2026-06-03 17:04:37] [INFO] Wykonano progowanie z progiem 100
+[2026-06-03 17:04:47] [INFO] Przywrócono oryginalne wymiary.
+[2026-06-03 17:04:55] [INFO] Wykonano progowanie z progiem 130
+[2026-06-03 17:08:52] [INFO] Uruchomienie aplikacji.
+[2026-06-03 17:09:00] [INFO] Załadowano plik: step5.jpg
+[2026-06-03 17:09:25] [INFO] Przywrócono oryginalne wymiary.
+[2026-06-03 17:09:27] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:09:29] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:09:30] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:09:32] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:09:41] [INFO] Wykonano negatyw.
+[2026-06-03 17:09:55] [INFO] Wykonano progowanie z progiem 110
+[2026-06-03 17:10:03] [INFO] Przywrócono oryginalne wymiary.
+[2026-06-03 17:11:03] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:11:05] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:11:06] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:11:12] [INFO] Wykonano konturowanie.
+[2026-06-03 17:11:20] [INFO] Przywrócono oryginalne wymiary.
+[2026-06-03 17:12:38] [INFO] Przywrócono oryginalne wymiary.
+[2026-06-03 17:12:41] [INFO] Obrócono obraz w lewo.
+[2026-06-03 17:12:45] [INFO] Wykonano konturowanie.
+[2026-06-03 17:12:49] [INFO] Wykonano negatyw.
+[2026-06-03 17:13:01] [INFO] Wykonano progowanie z progiem 110
+[2026-06-03 17:13:24] [ERROR] Błąd progowania: For input string: "0.2"
+[2026-06-03 17:13:43] [INFO] Zapisano plik: /home/jakub/Pictures/nowy.jpg
+[2026-06-03 17:13:50] [ERROR] Próba nadpisania pliku: /home/jakub/Pictures/nowy.jpg
